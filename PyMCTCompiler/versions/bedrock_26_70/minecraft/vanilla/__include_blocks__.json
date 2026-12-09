@@ -1,5 +1,12 @@
 {
-}
+    "chiseled_packed_ice": "chiseled_packed_ice",
+    "chiseled_soulshale": "chiseled_soulshale",
+    "packed_ice_bricks": "packed_ice_bricks",
+    "polished_calcite": "polished_calcite",
+    "polished_calcite_bricks": "polished_calcite_bricks",
+    "snow_bricks": "snow_bricks",
+
     "scaffolding": "scaffolding_2670",
     "powered_repeater": "powered_repeater_2670",
     "unpowered_repeater": "unpowered_repeater_2670"
+}
