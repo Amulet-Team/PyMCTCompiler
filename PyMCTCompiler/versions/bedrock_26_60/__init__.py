@@ -4,10 +4,10 @@ import os
 compiler = NBTBlockstateCompiler(
     os.path.dirname(__file__),
     version=[26, 60, 0],
-    version_max_known=[26, 60],
-    version_max=[100, -1],
+    version_max_known=[26, 66],
+    version_max=[26, 70, -1],
     parent_version="bedrock_26_50",
     data_version=18168865,
     data_version_max_known=18168865,
-    data_version_max=4294967295,
+    data_version_max=18168865,
 )
