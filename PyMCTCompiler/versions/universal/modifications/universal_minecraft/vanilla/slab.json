@@ -100,7 +100,12 @@
 		"purple_wool_slab",
 		"red_wool_slab",
 		"white_wool_slab",
-		"yellow_wool_slab"
+		"yellow_wool_slab",
+		"calcite_slab",
+		"packed_ice_brick_slab",
+		"polished_calcite_brick_slab",
+		"polished_calcite_slab",
+		"snow_brick_slab"
 	],
 	"add": {
 		"slab": {
@@ -206,7 +211,12 @@
 					"\"purple_wool\"",
 					"\"red_wool\"",
 					"\"white_wool\"",
-					"\"yellow_wool\""
+					"\"yellow_wool\"",
+					"\"calcite\"",
+					"\"packed_ice_brick\"",
+					"\"polished_calcite_brick\"",
+					"\"polished_calcite\"",
+					"\"snow_brick\""
 				],
 				"type": [
 					"\"top\"",
