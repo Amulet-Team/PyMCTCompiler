@@ -5,6 +5,12 @@
     "polished_calcite_brick_wall": ["polished_calcite_brick_wall", "wall_connections_16"],
     "snow_brick_wall": ["snow_brick_wall", "wall_connections_16"],
 
+    "calcite_stairs": "calcite_stairs",
+    "packed_ice_brick_stairs": "packed_ice_brick_stairs",
+    "polished_calcite_brick_stairs": "polished_calcite_brick_stairs",
+    "polished_calcite_stairs": "polished_calcite_stairs",
+    "snow_brick_stairs": "snow_brick_stairs",
+
     "chiseled_packed_ice": "chiseled_packed_ice",
     "chiseled_soulshale": "chiseled_soulshale",
     "packed_ice_bricks": "packed_ice_bricks",

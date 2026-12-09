@@ -3,5 +3,11 @@
     "packed_ice_brick_wall": "packed_ice_brick_wall",
     "polished_calcite_brick_wall": "polished_calcite_brick_wall",
     "polished_calcite_wall": "polished_calcite_wall",
-    "snow_brick_wall": "snow_brick_wall"
+    "snow_brick_wall": "snow_brick_wall",
+
+    "calcite_stairs": "calcite_stairs",
+    "packed_ice_brick_stairs": "packed_ice_brick_stairs",
+    "polished_calcite_brick_stairs": "polished_calcite_brick_stairs",
+    "polished_calcite_stairs": "polished_calcite_stairs",
+    "snow_brick_stairs": "snow_brick_stairs"
 }
