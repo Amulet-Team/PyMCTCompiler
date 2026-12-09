@@ -31,7 +31,12 @@
 		"polished_cinnabar_wall",
 		"polished_sulfur_wall",
 		"sulfur_brick_wall",
-		"sulfur_wall"
+		"sulfur_wall",
+		"calcite_wall",
+		"packed_ice_brick_wall",
+		"polished_calcite_wall",
+		"polished_calcite_brick_wall",
+		"snow_brick_wall"
 	],
 	"add": {
 		"wall": {
@@ -68,7 +73,12 @@
 					"\"polished_cinnabar\"",
 					"\"polished_sulfur\"",
 					"\"sulfur_brick\"",
-					"\"sulfur\""
+					"\"sulfur\"",
+					"\"calcite\"",
+					"\"packed_ice_brick\"",
+					"\"polished_calcite\"",
+					"\"polished_calcite_brick\"",
+					"\"snow_brick\""
 				],
 				"east": [
 					"\"none\"",
