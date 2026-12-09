@@ -15,5 +15,7 @@
     "packed_ice_brick_stairs": "packed_ice_brick_stairs",
     "polished_calcite_brick_stairs": "polished_calcite_brick_stairs",
     "polished_calcite_stairs": "polished_calcite_stairs",
-    "snow_brick_stairs": "snow_brick_stairs"
+    "snow_brick_stairs": "snow_brick_stairs",
+
+    "jukebox": ["jukebox_264", ">nbt.jukebox.j113"]
 }
