@@ -1,0 +1,12 @@
+{
+	"add": {
+		"biomes": {
+			"minecraft:ice_caves": [
+				196,
+				"universal_minecraft:ice_caves"
+			]
+		},
+		"universal_remap": {}
+	},
+	"remove": []
+}

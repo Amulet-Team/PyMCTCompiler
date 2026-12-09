@@ -1,0 +1,38 @@
+{
+    "calcite_wall": ["calcite_wall", "wall_connections_16"],
+    "packed_ice_brick_wall": ["packed_ice_brick_wall", "wall_connections_16"],
+    "polished_calcite_wall": ["polished_calcite_wall", "wall_connections_16"],
+    "polished_calcite_brick_wall": ["polished_calcite_brick_wall", "wall_connections_16"],
+    "snow_brick_wall": ["snow_brick_wall", "wall_connections_16"],
+
+    "calcite_slab": "calcite_slab",
+    "calcite_double_slab": "calcite_double_slab",
+    "packed_ice_brick_slab": "packed_ice_brick_slab",
+    "packed_ice_brick_double_slab": "packed_ice_brick_double_slab",
+    "polished_calcite_brick_slab": "polished_calcite_brick_slab",
+    "polished_calcite_brick_double_slab": "polished_calcite_brick_double_slab",
+    "polished_calcite_slab": "polished_calcite_slab",
+    "polished_calcite_double_slab": "polished_calcite_double_slab",
+    "snow_brick_slab": "snow_brick_slab",
+    "snow_brick_double_slab": "snow_brick_double_slab",
+
+    "calcite_stairs": "calcite_stairs",
+    "packed_ice_brick_stairs": "packed_ice_brick_stairs",
+    "polished_calcite_brick_stairs": "polished_calcite_brick_stairs",
+    "polished_calcite_stairs": "polished_calcite_stairs",
+    "snow_brick_stairs": "snow_brick_stairs",
+
+    "brittle_ice": "brittle_ice",
+    "calcite_pillar": "calcite_pillar",
+
+    "chiseled_packed_ice": "chiseled_packed_ice",
+    "chiseled_soulshale": "chiseled_soulshale",
+    "packed_ice_bricks": "packed_ice_bricks",
+    "polished_calcite": "polished_calcite",
+    "polished_calcite_bricks": "polished_calcite_bricks",
+    "snow_bricks": "snow_bricks",
+
+    "scaffolding": "scaffolding_2670",
+    "powered_repeater": "powered_repeater_2670",
+    "unpowered_repeater": "unpowered_repeater_2670"
+}

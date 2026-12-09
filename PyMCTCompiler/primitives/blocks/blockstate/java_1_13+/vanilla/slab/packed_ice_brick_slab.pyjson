@@ -1,0 +1,1 @@
+blockstate.material_helper("minecraft", "packed_ice_brick_slab", "\"packed_ice_brick\"", "universal_minecraft", "slab", {"type": ["\"top\"","\"bottom\"","\"double\""]}, default="minecraft:stone_slab")
