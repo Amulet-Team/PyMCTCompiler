@@ -1,0 +1,17 @@
+{
+	"add": {
+		"disc_press": {
+			"properties": {
+                "facing": [
+                    "\"south\"",
+                    "\"west\"",
+                    "\"north\"",
+                    "\"east\""
+                ]
+            },
+			"defaults": {
+                "facing": "\"south\""
+            }
+		}
+	}
+}
