@@ -4,6 +4,6 @@
     "redstone_wire": "redstone_wire_2660",
 
 //  "disc_press": "disc_press",
-//  "ice_crystal": "ice_crystal",
+    "ice_crystal": "ice_crystal",
     "icicle": "icicle"
 }
